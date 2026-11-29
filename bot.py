@@ -1,8 +1,5 @@
 import os
 import telebot
-import andro_cfw
-
-andro_cfw.patch() 
 
 TOKEN = os.environ.get('BOT_TOKEN')
 
